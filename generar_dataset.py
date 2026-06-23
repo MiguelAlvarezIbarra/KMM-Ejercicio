@@ -74,7 +74,7 @@ def calcular_diagnostico(edad, imc, glucosa, presion, horas_ejercicio, anteceden
 #  GENERACIÓN DE REGISTROS
 # ──────────────────────────────────────────────
 
-def generar_dataset(n=150):
+def generar_dataset(n=3000):
     registros = []
     for i in range(1, n + 1):
         edad              = random.randint(20, 80)
